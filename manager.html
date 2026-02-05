@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manager Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f9f5f0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        .box {
+            background: white;
+            width: 350px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background: #27ae60;
+            color: white;
+            border: none;
+            padding: 8px;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #219150;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>👨‍🍳 Manager Dashboard</h1>
+
+<div class="box">
+    <h3>Add Food Item</h3>
+
+    <input type="text" id="foodName" placeholder="Food Name">
+    <input type="number" id="foodPrice" placeholder="Price">
+
+    <button onclick="addItem()">Add Item</button>
+</div>
+
+<div class="box">
+    <h3>Current Menu</h3>
+    <ul id="menuList"></ul>
+</div>
+
+<script>
+let menu = JSON.parse(localStorage.getItem("menu")) || [];
+
+function addItem() {
+    let name = document.getElementById("foodName").value;
+    let price = document.getElementById("foodPrice").value;
+
+    if (name === "" || price === "") {
+        alert("Please enter food name and price");
+        return;
+    }
+
+    menu.push({ name, price });
+    localStorage.setItem("menu", JSON.stringify(menu));
+
+    displayMenu();
+
+    document.getElementById("foodName").value = "";
+    document.getElementById("foodPrice").value = "";
+}
+
+function displayMenu() {
+    let list = document.getElementById("menuList");
+    list.innerHTML = "";
+
+    menu.forEach(item => {
+        let li = document.createElement("li");
+        li.textContent = item.name + " - ₹" + item.price;
+        list.appendChild(li);
+    });
+}
+
+displayMenu();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+body {
+    background: linear-gradient(to right, #da75ff, #7effe9);
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.photo {
+    width: 250px;
+    height:350px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.6);
+    margin: 20px 0;
+}
+
+.message {
+    font-size: 20px;
+    margin: 20px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #ff004f;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e60045;
+}
+
+#loveText {
+    margin-top: 20px;
+    font-size: 24px;
+}
+
+.heart {
+    position: fixed;
+    color: red;
+    font-size: 24px;
+    animation: float 4s linear infinite;
+}
+
+@keyframes float {
+    0% { bottom: 0; opacity: 1; }
+    100% { bottom: 100%; opacity: 0; }
+}

@@ -1,0 +1,51 @@
+body {
+    font-family: Arial;
+    background: #fff7ef;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #d35400;
+}
+
+.menu, .cart, .reviews {
+    background: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+button {
+    background: #e67e22;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d35400;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.review {
+    background: #ffe0b2;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+}

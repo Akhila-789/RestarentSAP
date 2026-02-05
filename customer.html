@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Restaurant</title>
+    <link rel="stylesheet" href="style3.css">
+</head>
+<body>
+
+<h1>🍴 My Restaurant</h1>
+
+<div class="menu">
+    <h2>Food Menu</h2>
+
+    <div class="item">
+        <span>Burger 🍔</span>
+        <span>₹120</span>
+        <button onclick="addToCart('Burger',120)">Add</button>
+    </div>
+
+    <div class="item">
+        <span>Pizza 🍕</span>
+        <span>₹250</span>
+        <button onclick="addToCart('Pizza',250)">Add</button>
+    </div>
+
+    <div class="item">
+        <span>Pasta 🍝</span>
+        <span>₹180</span>
+        <button onclick="addToCart('Pasta',180)">Add</button>
+    </div>
+
+    <div class="item">
+        <span>Cold Drink 🥤</span>
+        <span>₹60</span>
+        <button onclick="addToCart('Cold Drink',60)">Add</button>
+    </div>
+</div>
+
+<div class="cart">
+    <h2>🛒 Cart / Bill</h2>
+    <ul id="cartItems"></ul>
+    <h3>Total: ₹<span id="total">0</span></h3>
+    <button onclick="clearCart()">Clear Cart</button>
+</div>
+
+<div class="reviews">
+    <h2>💬 Customer Reviews</h2>
+
+    <input type="text" id="name" placeholder="Your Name">
+    
+    <select id="rating">
+        <option value="5">⭐⭐⭐⭐⭐ - Excellent</option>
+        <option value="4">⭐⭐⭐⭐ - Good</option>
+        <option value="3">⭐⭐⭐ - Average</option>
+        <option value="2">⭐⭐ - Poor</option>
+        <option value="1">⭐ - Very Bad</option>
+    </select>
+
+    <textarea id="reviewText" placeholder="Write your review here..."></textarea>
+
+    <button onclick="submitReview()">Submit Review</button>
+
+    <div id="reviewList"></div>
+</div>
+
+<script src="script3.js"></script>
+</body>
+</html>
